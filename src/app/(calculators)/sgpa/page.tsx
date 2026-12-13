@@ -27,6 +27,7 @@ const gradeOptions = [
 ];
 
 export default function SGPACalculatorPage() {
+  const [mode, setMode] = useState<'curriculum' | 'general'>('curriculum');
   const [batch, setBatch] = useState('2022');
   const [branch, setBranch] = useState('CSE');
   const [semester, setSemester] = useState('4');
@@ -45,6 +46,11 @@ export default function SGPACalculatorPage() {
 
   // Load curriculum data when batch/branch/semester changes
   useEffect(() => {
+    if (mode === 'general') {
+      setSubjects([{ id: '1', subjectCode: '', subjectName: '', credits: 3, grade: '', gradePoint: 0 }]);
+      return;
+    }
+    
     const result = getCurriculum({ batch, branch, semester: parseInt(semester) });
     if (result.ok) {
       const curriculum = result.value;
@@ -68,7 +74,7 @@ export default function SGPACalculatorPage() {
       setCurriculumSubjects([]);
       setSubjects([{ id: '1', subjectCode: '', subjectName: '', credits: 3, grade: '', gradePoint: 0 }]);
     }
-  }, [batch, branch, semester]);
+  }, [batch, branch, semester, mode]);
 
   const addSubject = () => {
     setSubjects([
@@ -105,8 +111,8 @@ export default function SGPACalculatorPage() {
   const calculateSGPA = () => {
     const allSubjects = [...subjects];
     
-    // Add Open Elective if included
-    if (includeOpenElective && openElectiveGrade) {
+    // Add Open Elective if included (only in curriculum mode)
+    if (mode === 'curriculum' && includeOpenElective && openElectiveGrade) {
       const gradeOption = gradeOptions.find((g) => g.grade === openElectiveGrade);
       allSubjects.push({
         id: 'open-elective',
@@ -120,8 +126,8 @@ export default function SGPACalculatorPage() {
       });
     }
     
-    // Add Professional Elective if included
-    if (includeProfessionalElective && professionalElectiveGrade) {
+    // Add Professional Elective if included (only in curriculum mode)
+    if (mode === 'curriculum' && includeProfessionalElective && professionalElectiveGrade) {
       const gradeOption = gradeOptions.find((g) => g.grade === professionalElectiveGrade);
       allSubjects.push({
         id: 'professional-elective',
@@ -149,8 +155,8 @@ export default function SGPACalculatorPage() {
   // Calculate total credits including electives
   const getTotalCredits = () => {
     let total = subjects.reduce((sum, s) => sum + (s.grade ? s.credits : 0), 0);
-    if (includeOpenElective && openElectiveGrade) total += 3;
-    if (includeProfessionalElective && professionalElectiveGrade) total += 3;
+    if (mode === 'curriculum' && includeOpenElective && openElectiveGrade) total += 3;
+    if (mode === 'curriculum' && includeProfessionalElective && professionalElectiveGrade) total += 3;
     return total;
   };
   
@@ -158,8 +164,8 @@ export default function SGPACalculatorPage() {
   
   const getSubjectCount = () => {
     let count = subjects.filter((s) => s.grade).length;
-    if (includeOpenElective && openElectiveGrade) count += 1;
-    if (includeProfessionalElective && professionalElectiveGrade) count += 1;
+    if (mode === 'curriculum' && includeOpenElective && openElectiveGrade) count += 1;
+    if (mode === 'curriculum' && includeProfessionalElective && professionalElectiveGrade) count += 1;
     return count;
   };
 
@@ -173,186 +179,226 @@ export default function SGPACalculatorPage() {
       <div>
         <h1 className="text-3xl font-bold text-gray-900">SGPA Calculator</h1>
         <p className="text-gray-600 mt-2">
-          Calculate your Semester Grade Point Average using official VVCE curriculum data
+          Calculate your Semester Grade Point Average
         </p>
-        <div className="mt-4 inline-flex items-center gap-2 bg-green-50 border border-green-200 text-green-800 text-sm px-3 py-1 rounded-full">
-          <span className="font-semibold">✓ VERIFIED</span>
-          <span>Using official VVCE curriculum data</span>
-        </div>
-      </div>
-
-      {/* Curriculum Selector */}
-      <div className="bg-white rounded-lg border border-gray-200 p-6 space-y-4">
-        <h2 className="text-lg font-semibold text-gray-900">Select Your Curriculum</h2>
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-4">
-          <div>
-            <label className="block text-sm font-medium text-gray-700 mb-2">
-              Admission Batch
-            </label>
-            <select
-              value={batch}
-              onChange={(e) => setBatch(e.target.value)}
-              className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
-            >
-              {availableBatches.map((b) => (
-                <option key={b} value={b}>{b} Scheme</option>
-              ))}
-            </select>
-          </div>
-
-          <div>
-            <label className="block text-sm font-medium text-gray-700 mb-2">
-              Branch
-            </label>
-            <select
-              value={branch}
-              onChange={(e) => setBranch(e.target.value)}
-              className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
-            >
-              {availableBranches.map((b) => (
-                <option key={b} value={b}>{b}</option>
-              ))}
-            </select>
-          </div>
-
-          <div>
-            <label className="block text-sm font-medium text-gray-700 mb-2">
-              Semester
-            </label>
-            <select
-              value={semester}
-              onChange={(e) => setSemester(e.target.value)}
-              className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
-            >
-              {availableSemesters.map((s) => (
-                <option key={s} value={s}>Semester {s}</option>
-              ))}
-            </select>
-          </div>
-
-          <div className="flex items-end">
-            <button
-              onClick={() => setUseCustomSubjects(!useCustomSubjects)}
-              className="w-full px-4 py-2 bg-gray-100 text-gray-700 text-sm font-medium rounded-md hover:bg-gray-200 transition-colors"
-            >
-              {useCustomSubjects ? 'Use Curriculum' : 'Custom Subjects'}
-            </button>
-          </div>
-        </div>
-
-        {curriculumSubjects.length > 0 && (
-          <div className="text-sm text-gray-600">
-            <strong>Loaded:</strong> {curriculumSubjects.length} subjects from {batch} {branch} Semester {semester}
-          </div>
-        )}
-      </div>
-
-      {/* Electives Section */}
-      <div className="bg-gradient-to-br from-purple-50 to-blue-50 border border-purple-200 rounded-lg p-6 space-y-4">
-        <h2 className="text-lg font-semibold text-gray-900">Electives (Optional)</h2>
-        <p className="text-sm text-gray-600">Add electives if you have taken them this semester (3 credits each)</p>
-
-        {/* Open Elective */}
-        <div className="bg-white rounded-lg p-4 space-y-3">
-          <label className="flex items-center gap-3 cursor-pointer">
-            <input
-              type="checkbox"
-              checked={includeOpenElective}
-              onChange={(e) => setIncludeOpenElective(e.target.checked)}
-              className="w-5 h-5 text-purple-600 rounded focus:ring-2 focus:ring-purple-500"
-            />
-            <span className="font-semibold text-gray-900">Open Elective (OE) - 3 Credits</span>
-          </label>
+        
+        {/* Mode Selection */}
+        <div className="mt-4 flex flex-wrap gap-3">
+          <button
+            onClick={() => setMode('curriculum')}
+            className={`px-5 py-2.5 text-sm font-medium rounded-lg transition-all ${
+              mode === 'curriculum'
+                ? 'bg-blue-600 text-white shadow-md'
+                : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
+            }`}
+          >
+            📚 VVCE Curriculum
+          </button>
+          <button
+            onClick={() => setMode('general')}
+            className={`px-5 py-2.5 text-sm font-medium rounded-lg transition-all ${
+              mode === 'general'
+                ? 'bg-green-600 text-white shadow-md'
+                : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
+            }`}
+          >
+            ✏️ General
+          </button>
           
-          {includeOpenElective && (
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-3 pl-8">
-              <div>
-                <label className="block text-sm font-medium text-gray-700 mb-1">
-                  Subject Name
-                </label>
-                <input
-                  type="text"
-                  value={openElectiveName}
-                  onChange={(e) => setOpenElectiveName(e.target.value)}
-                  placeholder="e.g., Data Analytics"
-                  className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-purple-500"
-                />
-              </div>
-              <div>
-                <label className="block text-sm font-medium text-gray-700 mb-1">
-                  Grade
-                </label>
-                <select
-                  value={openElectiveGrade}
-                  onChange={(e) => setOpenElectiveGrade(e.target.value)}
-                  className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-purple-500"
-                >
-                  <option value="">Select Grade</option>
-                  {gradeOptions.map((g) => (
-                    <option key={g.grade} value={g.grade}>
-                      {g.label}
-                    </option>
-                  ))}
-                </select>
-              </div>
+          {mode === 'curriculum' && (
+            <div className="inline-flex items-center gap-2 bg-green-50 border border-green-200 text-green-800 text-sm px-3 py-1 rounded-full">
+              <span className="font-semibold">✓ VERIFIED</span>
+              <span>Using official VVCE curriculum data</span>
             </div>
           )}
-        </div>
-
-        {/* Professional Elective */}
-        <div className="bg-white rounded-lg p-4 space-y-3">
-          <label className="flex items-center gap-3 cursor-pointer">
-            <input
-              type="checkbox"
-              checked={includeProfessionalElective}
-              onChange={(e) => setIncludeProfessionalElective(e.target.checked)}
-              className="w-5 h-5 text-blue-600 rounded focus:ring-2 focus:ring-blue-500"
-            />
-            <span className="font-semibold text-gray-900">Professional Elective (PE) - 3 Credits</span>
-          </label>
           
-          {includeProfessionalElective && (
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-3 pl-8">
-              <div>
-                <label className="block text-sm font-medium text-gray-700 mb-1">
-                  Subject Name
-                </label>
-                <input
-                  type="text"
-                  value={professionalElectiveName}
-                  onChange={(e) => setProfessionalElectiveName(e.target.value)}
-                  placeholder="e.g., Machine Learning"
-                  className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
-                />
-              </div>
-              <div>
-                <label className="block text-sm font-medium text-gray-700 mb-1">
-                  Grade
-                </label>
-                <select
-                  value={professionalElectiveGrade}
-                  onChange={(e) => setProfessionalElectiveGrade(e.target.value)}
-                  className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
-                >
-                  <option value="">Select Grade</option>
-                  {gradeOptions.map((g) => (
-                    <option key={g.grade} value={g.grade}>
-                      {g.label}
-                    </option>
-                  ))}
-                </select>
-              </div>
+          {mode === 'general' && (
+            <div className="inline-flex items-center gap-2 bg-blue-50 border border-blue-200 text-blue-800 text-sm px-3 py-1 rounded-full">
+              <span className="font-semibold">ℹ CUSTOM</span>
+              <span>For any degree - add your own subjects</span>
             </div>
           )}
         </div>
       </div>
+
+      {/* Curriculum Selector - Only show in curriculum mode */}
+      {mode === 'curriculum' && (
+        <div className="bg-white rounded-lg border border-gray-200 p-6 space-y-4">
+          <h2 className="text-lg font-semibold text-gray-900">Select Your Curriculum</h2>
+          <div className="grid grid-cols-1 md:grid-cols-4 gap-4">
+            <div>
+              <label className="block text-sm font-medium text-gray-700 mb-2">
+                Admission Batch
+              </label>
+              <select
+                value={batch}
+                onChange={(e) => setBatch(e.target.value)}
+                className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+              >
+                {availableBatches.map((b) => (
+                  <option key={b} value={b}>{b} Scheme</option>
+                ))}
+              </select>
+            </div>
+
+            <div>
+              <label className="block text-sm font-medium text-gray-700 mb-2">
+                Branch
+              </label>
+              <select
+                value={branch}
+                onChange={(e) => setBranch(e.target.value)}
+                className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+              >
+                {availableBranches.map((b) => (
+                  <option key={b} value={b}>{b}</option>
+                ))}
+              </select>
+            </div>
+
+            <div>
+              <label className="block text-sm font-medium text-gray-700 mb-2">
+                Semester
+              </label>
+              <select
+                value={semester}
+                onChange={(e) => setSemester(e.target.value)}
+                className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+              >
+                {availableSemesters.map((s) => (
+                  <option key={s} value={s}>Semester {s}</option>
+                ))}
+              </select>
+            </div>
+
+            <div className="flex items-end">
+              <button
+                onClick={() => setUseCustomSubjects(!useCustomSubjects)}
+                className="w-full px-4 py-2 bg-gray-100 text-gray-700 text-sm font-medium rounded-md hover:bg-gray-200 transition-colors"
+              >
+                {useCustomSubjects ? 'Use Curriculum' : 'Custom Subjects'}
+              </button>
+            </div>
+          </div>
+
+          {curriculumSubjects.length > 0 && (
+            <div className="text-sm text-gray-600">
+              <strong>Loaded:</strong> {curriculumSubjects.length} subjects from {batch} {branch} Semester {semester}
+            </div>
+          )}
+        </div>
+      )}
+
+      {/* Electives Section - Only show in curriculum mode */}
+      {mode === 'curriculum' && (
+        <div className="bg-gradient-to-br from-purple-50 to-blue-50 border border-purple-200 rounded-lg p-6 space-y-4">
+          <h2 className="text-lg font-semibold text-gray-900">Electives (Optional)</h2>
+          <p className="text-sm text-gray-600">Add electives if you have taken them this semester (3 credits each)</p>
+
+          {/* Open Elective */}
+          <div className="bg-white rounded-lg p-4 space-y-3">
+            <label className="flex items-center gap-3 cursor-pointer">
+              <input
+                type="checkbox"
+                checked={includeOpenElective}
+                onChange={(e) => setIncludeOpenElective(e.target.checked)}
+                className="w-5 h-5 text-purple-600 rounded focus:ring-2 focus:ring-purple-500"
+              />
+              <span className="font-semibold text-gray-900">Open Elective (OE) - 3 Credits</span>
+            </label>
+            
+            {includeOpenElective && (
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3 pl-8">
+                <div>
+                  <label className="block text-sm font-medium text-gray-700 mb-1">
+                    Subject Name
+                  </label>
+                  <input
+                    type="text"
+                    value={openElectiveName}
+                    onChange={(e) => setOpenElectiveName(e.target.value)}
+                    placeholder="e.g., Data Analytics"
+                    className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-purple-500"
+                  />
+                </div>
+                <div>
+                  <label className="block text-sm font-medium text-gray-700 mb-1">
+                    Grade
+                  </label>
+                  <select
+                    value={openElectiveGrade}
+                    onChange={(e) => setOpenElectiveGrade(e.target.value)}
+                    className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-purple-500"
+                  >
+                    <option value="">Select Grade</option>
+                    {gradeOptions.map((g) => (
+                      <option key={g.grade} value={g.grade}>
+                        {g.label}
+                      </option>
+                    ))}
+                  </select>
+                </div>
+              </div>
+            )}
+          </div>
+
+          {/* Professional Elective */}
+          <div className="bg-white rounded-lg p-4 space-y-3">
+            <label className="flex items-center gap-3 cursor-pointer">
+              <input
+                type="checkbox"
+                checked={includeProfessionalElective}
+                onChange={(e) => setIncludeProfessionalElective(e.target.checked)}
+                className="w-5 h-5 text-blue-600 rounded focus:ring-2 focus:ring-blue-500"
+              />
+              <span className="font-semibold text-gray-900">Professional Elective (PE) - 3 Credits</span>
+            </label>
+            
+            {includeProfessionalElective && (
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3 pl-8">
+                <div>
+                  <label className="block text-sm font-medium text-gray-700 mb-1">
+                    Subject Name
+                  </label>
+                  <input
+                    type="text"
+                    value={professionalElectiveName}
+                    onChange={(e) => setProfessionalElectiveName(e.target.value)}
+                    placeholder="e.g., Machine Learning"
+                    className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+                  />
+                </div>
+                <div>
+                  <label className="block text-sm font-medium text-gray-700 mb-1">
+                    Grade
+                  </label>
+                  <select
+                    value={professionalElectiveGrade}
+                    onChange={(e) => setProfessionalElectiveGrade(e.target.value)}
+                    className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+                  >
+                    <option value="">Select Grade</option>
+                    {gradeOptions.map((g) => (
+                      <option key={g.grade} value={g.grade}>
+                        {g.label}
+                      </option>
+                    ))}
+                  </select>
+                </div>
+              </div>
+            )}
+          </div>
+        </div>
+      )}
 
       {/* Subjects Table */}
       <div className="bg-white rounded-lg border border-gray-200 overflow-hidden">
         <div className="p-6 space-y-4">
           <div className="flex items-center justify-between">
-            <h2 className="text-lg font-semibold text-gray-900">Core Subject Grades</h2>
-            {useCustomSubjects && (
+            <h2 className="text-lg font-semibold text-gray-900">
+              {mode === 'general' ? 'Your Subjects' : 'Core Subject Grades'}
+            </h2>
+            {(mode === 'general' || useCustomSubjects) && (
               <button
                 onClick={addSubject}
                 className="inline-flex items-center gap-2 px-4 py-2 bg-blue-600 text-white text-sm font-medium rounded-lg hover:bg-blue-700 transition-colors"
@@ -369,7 +415,7 @@ export default function SGPACalculatorPage() {
             <div className="col-span-4">Subject Name</div>
             <div className="col-span-2">Credits</div>
             <div className="col-span-3">Grade</div>
-            {useCustomSubjects && <div className="col-span-1"></div>}
+            {(mode === 'general' || useCustomSubjects) && <div className="col-span-1"></div>}
           </div>
 
           {/* Subject Rows */}
@@ -379,8 +425,9 @@ export default function SGPACalculatorPage() {
                 <input
                   type="text"
                   value={subject.subjectCode}
-                  disabled={!useCustomSubjects}
+                  disabled={mode === 'curriculum' && !useCustomSubjects}
                   onChange={(e) => updateSubject(subject.id, 'subjectCode', e.target.value)}
+                  placeholder={mode === 'general' ? 'e.g., CS101' : ''}
                   className="w-full px-3 py-2 border border-gray-300 rounded-md text-sm font-mono focus:outline-none focus:ring-2 focus:ring-blue-500 disabled:bg-gray-50"
                 />
               </div>
@@ -388,8 +435,9 @@ export default function SGPACalculatorPage() {
                 <input
                   type="text"
                   value={subject.subjectName}
-                  disabled={!useCustomSubjects}
+                  disabled={mode === 'curriculum' && !useCustomSubjects}
                   onChange={(e) => updateSubject(subject.id, 'subjectName', e.target.value)}
+                  placeholder={mode === 'general' ? 'e.g., Data Structures' : ''}
                   className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 disabled:bg-gray-50"
                 />
               </div>
@@ -399,10 +447,11 @@ export default function SGPACalculatorPage() {
                   min="1"
                   max="10"
                   value={subject.credits}
-                  disabled={!useCustomSubjects}
+                  disabled={mode === 'curriculum' && !useCustomSubjects}
                   onChange={(e) =>
                     updateSubject(subject.id, 'credits', parseInt(e.target.value) || 0)
                   }
+                  placeholder={mode === 'general' ? '3' : ''}
                   className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 disabled:bg-gray-50"
                 />
               </div>
@@ -420,7 +469,7 @@ export default function SGPACalculatorPage() {
                   ))}
                 </select>
               </div>
-              {useCustomSubjects && (
+              {(mode === 'general' || useCustomSubjects) && (
                 <div className="col-span-1 flex justify-center">
                   <button
                     onClick={() => removeSubject(subject.id)}
@@ -454,25 +503,12 @@ export default function SGPACalculatorPage() {
             </div>
             <div className="flex justify-between">
               <span className="text-blue-100">Subjects Counted:</span>
-              <span className="font-semibold">
-                {getSubjectCount()} / {subjects.length + (includeOpenElective ? 1 : 0) + (includeProfessionalElective ? 1 : 0)}
-              </span>
+              <span className="font-semibold">{getSubjectCount()}</span>
             </div>
             <div className="flex justify-between">
-              <span className="text-blue-100">Data Source:</span>
-              <span className="font-semibold">{useCustomSubjects ? 'Custom' : 'VVCE Official'}</span>
+              <span className="text-blue-100">Mode:</span>
+              <span className="font-semibold">{mode === 'general' ? 'General' : 'VVCE Official'}</span>
             </div>
-            {(includeOpenElective || includeProfessionalElective) && (
-              <div className="pt-2 border-t border-blue-400">
-                <div className="text-blue-100 text-xs">Includes Electives:</div>
-                {includeOpenElective && openElectiveGrade && (
-                  <div className="text-xs">✓ Open Elective (3 cr)</div>
-                )}
-                {includeProfessionalElective && professionalElectiveGrade && (
-                  <div className="text-xs">✓ Professional Elective (3 cr)</div>
-                )}
-              </div>
-            )}
           </div>
         </div>
       </div>
@@ -480,14 +516,24 @@ export default function SGPACalculatorPage() {
       {/* Instructions */}
       <div className="bg-gray-50 rounded-lg p-6 text-sm text-gray-600">
         <h3 className="font-semibold text-gray-900 mb-2">How to use:</h3>
-        <ol className="list-decimal list-inside space-y-1">
-          <li>Select your admission batch, branch, and semester</li>
-          <li>Your curriculum subjects will load automatically with correct credits</li>
-          <li><strong>Optional:</strong> Check boxes to add Open Elective and/or Professional Elective (3 credits each)</li>
-          <li>Select the grade you received for each subject</li>
-          <li>Your SGPA will be calculated automatically including electives</li>
-          <li>Use &quot;Custom Subjects&quot; mode if your subjects differ from the standard curriculum</li>
-        </ol>
+        {mode === 'curriculum' ? (
+          <ol className="list-decimal list-inside space-y-1">
+            <li>Select your admission batch, branch, and semester</li>
+            <li>Your curriculum subjects will load automatically with correct credits</li>
+            <li><strong>Optional:</strong> Check boxes to add Open Elective and/or Professional Elective (3 credits each)</li>
+            <li>Select the grade you received for each subject</li>
+            <li>Your SGPA will be calculated automatically including electives</li>
+            <li>Use &quot;Custom Subjects&quot; button if your subjects differ from the standard curriculum</li>
+          </ol>
+        ) : (
+          <ol className="list-decimal list-inside space-y-1">
+            <li>Click &quot;Add Subject&quot; to add more subjects</li>
+            <li>Enter subject code, name, and credits for each subject</li>
+            <li>Select the grade you received</li>
+            <li>Your SGPA will be calculated automatically</li>
+            <li>This mode works for any degree - not just engineering!</li>
+          </ol>
+        )}
       </div>
     </div>
   );
