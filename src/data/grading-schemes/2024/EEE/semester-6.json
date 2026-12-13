@@ -1,0 +1,413 @@
+{
+  "batch": "2024",
+  "branch": "EEE",
+  "branchFull": "Electrical & Electronics Engineering",
+  "semester": 6,
+  "gradingSchemeId": "VVCE-2024",
+  "totalCredits": 21,
+  "subjects": [
+    {
+      "subjectCode": "BEECS601",
+      "subjectName": "Control Systems",
+      "credits": 3,
+      "courseType": "THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2024_syllabus_Final.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BEEPS602",
+      "subjectName": "Power System Analysis - II",
+      "credits": 3,
+      "courseType": "THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2024_syllabus_Final.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BEESP603",
+      "subjectName": "Switchgear and Protection",
+      "credits": 2,
+      "courseType": "THEORY",
+      "lectureHours": 2,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2024_syllabus_Final.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BEEEC604",
+      "subjectName": "Electrical Estimation and Costing",
+      "credits": 3,
+      "courseType": "ELECTIVE_THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": true,
+      "electiveGroup": "Professional Elective-II",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2024_syllabus_Final.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BEEPL604",
+      "subjectName": "Programmable Logic Controllers",
+      "credits": 3,
+      "courseType": "ELECTIVE_THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": true,
+      "electiveGroup": "Professional Elective-II",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2024_syllabus_Final.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BEEAP604",
+      "subjectName": "Advanced Power Electronics",
+      "credits": 3,
+      "courseType": "ELECTIVE_THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": true,
+      "electiveGroup": "Professional Elective-II",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2024_syllabus_Final.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BEEBM604",
+      "subjectName": "Battery Management Systems",
+      "credits": 3,
+      "courseType": "ELECTIVE_THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": true,
+      "electiveGroup": "Professional Elective-II",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2024_syllabus_Final.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BEEOP604",
+      "subjectName": "OOP with C++ for Electrical Engineering",
+      "credits": 3,
+      "courseType": "ELECTIVE_THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": true,
+      "electiveGroup": "Professional Elective-II",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2024_syllabus_Final.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BEEAR604",
+      "subjectName": "Application of AI and IOT in Renewable energy Sources",
+      "credits": 3,
+      "courseType": "ELECTIVE_THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": true,
+      "electiveGroup": "Professional Elective-II",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2024_syllabus_Final.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BEECL605",
+      "subjectName": "Control Systems Laboratory",
+      "credits": 1,
+      "courseType": "LAB",
+      "lectureHours": 0,
+      "tutorialHours": 0,
+      "practicalHours": 2,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2024_syllabus_Final.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BEEPL606",
+      "subjectName": "Power System Laboratory",
+      "credits": 1,
+      "courseType": "LAB",
+      "lectureHours": 0,
+      "tutorialHours": 0,
+      "practicalHours": 2,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2024_syllabus_Final.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BEEPR607",
+      "subjectName": "Major Project Phase \u2013 I",
+      "credits": 2,
+      "courseType": "PROJECT",
+      "lectureHours": 0,
+      "tutorialHours": 0,
+      "practicalHours": 2,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2024_syllabus_Final.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BEEEH608",
+      "subjectName": "Electric and Hybrid Electric Vehicles",
+      "credits": 3,
+      "courseType": "ELECTIVE_THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": true,
+      "electiveGroup": "Open Elective-II",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2024_syllabus_Final.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BEEPL608",
+      "subjectName": "Fundamentals of Programmable Logic Controllers",
+      "credits": 3,
+      "courseType": "ELECTIVE_THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": true,
+      "electiveGroup": "Open Elective-II",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2024_syllabus_Final.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BEEEA608",
+      "subjectName": "Energy Auditing",
+      "credits": 3,
+      "courseType": "ELECTIVE_THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": true,
+      "electiveGroup": "Open Elective-II",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2024_syllabus_Final.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BEEBM608",
+      "subjectName": "Introduction to Battery Management System",
+      "credits": 3,
+      "courseType": "ELECTIVE_THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": true,
+      "electiveGroup": "Open Elective-II",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2024_syllabus_Final.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BEEDS609",
+      "subjectName": "Digital Signal Processing",
+      "credits": 3,
+      "courseType": "THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2024_syllabus_Final.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BENSK601",
+      "subjectName": "Environmental Studies",
+      "credits": 0,
+      "courseType": "AUDIT",
+      "lectureHours": 1,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2024_syllabus_Final.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BSFHK601",
+      "subjectName": "NSS/ PE / Yoga/NCC/MUSIC",
+      "credits": 0,
+      "courseType": "ACTIVITY",
+      "lectureHours": 0,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2024_syllabus_Final.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    }
+  ],
+  "sourceDocument": "2024_syllabus_Final.pdf",
+  "verifiedDate": "2026-11-24",
+  "verifiedBy": "Official VVCE Syllabus Documents",
+  "status": "VERIFIED"
+}

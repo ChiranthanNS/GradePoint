@@ -1,0 +1,203 @@
+{
+  "batch": "2022",
+  "branch": "CSE",
+  "branchFull": "Computer Science & Engineering",
+  "semester": 7,
+  "gradingSchemeId": "VVCE-2022",
+  "totalCredits": 17,
+  "subjects": [
+    {
+      "subjectCode": "BCSNS701",
+      "subjectName": "NoSQL Database",
+      "credits": 4,
+      "courseType": "THEORY_LAB",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 2,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "FINALIZED_CSE_VII_AND_VIII_-_2022_SCHEME_AND_SYLLABUS_-_CONSALIDATED.pdf",
+      "curriculumVersion": "2022 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BCSUI702",
+      "subjectName": "UI/UX Design",
+      "credits": 3,
+      "courseType": "THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "FINALIZED_CSE_VII_AND_VIII_-_2022_SCHEME_AND_SYLLABUS_-_CONSALIDATED.pdf",
+      "curriculumVersion": "2022 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BCSBD713",
+      "subjectName": "Big Data Analytics",
+      "credits": 3,
+      "courseType": "ELECTIVE_THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": true,
+      "electiveGroup": "Professional Elective-III",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "FINALIZED_CSE_VII_AND_VIII_-_2022_SCHEME_AND_SYLLABUS_-_CONSALIDATED.pdf",
+      "curriculumVersion": "2022 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BCSCF713",
+      "subjectName": "Cyber Security and Forensics",
+      "credits": 3,
+      "courseType": "ELECTIVE_THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": true,
+      "electiveGroup": "Professional Elective-III",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "FINALIZED_CSE_VII_AND_VIII_-_2022_SCHEME_AND_SYLLABUS_-_CONSALIDATED.pdf",
+      "curriculumVersion": "2022 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BCSCV713",
+      "subjectName": "Computer Vision",
+      "credits": 3,
+      "courseType": "ELECTIVE_THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": true,
+      "electiveGroup": "Professional Elective-III",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "FINALIZED_CSE_VII_AND_VIII_-_2022_SCHEME_AND_SYLLABUS_-_CONSALIDATED.pdf",
+      "curriculumVersion": "2022 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BCSNL714",
+      "subjectName": "Natural Language Processing",
+      "credits": 3,
+      "courseType": "ELECTIVE_THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": true,
+      "electiveGroup": "Professional Elective-IV",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "FINALIZED_CSE_VII_AND_VIII_-_2022_SCHEME_AND_SYLLABUS_-_CONSALIDATED.pdf",
+      "curriculumVersion": "2022 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BCSRP714",
+      "subjectName": "Robotic Process Automation",
+      "credits": 3,
+      "courseType": "ELECTIVE_THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": true,
+      "electiveGroup": "Professional Elective-IV",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "FINALIZED_CSE_VII_AND_VIII_-_2022_SCHEME_AND_SYLLABUS_-_CONSALIDATED.pdf",
+      "curriculumVersion": "2022 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BCSSA714",
+      "subjectName": "Storage Area Networks",
+      "credits": 3,
+      "courseType": "ELECTIVE_THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": true,
+      "electiveGroup": "Professional Elective-IV",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "FINALIZED_CSE_VII_AND_VIII_-_2022_SCHEME_AND_SYLLABUS_-_CONSALIDATED.pdf",
+      "curriculumVersion": "2022 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BCSPR785",
+      "subjectName": "Major Project (Phase- I)",
+      "credits": 4,
+      "courseType": "PROJECT",
+      "lectureHours": 0,
+      "tutorialHours": 2,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "FINALIZED_CSE_VII_AND_VIII_-_2022_SCHEME_AND_SYLLABUS_-_CONSALIDATED.pdf",
+      "curriculumVersion": "2022 Scheme",
+      "status": "VERIFIED"
+    }
+  ],
+  "sourceDocument": "FINALIZED_CSE_VII_AND_VIII_-_2022_SCHEME_AND_SYLLABUS_-_CONSALIDATED.pdf",
+  "verifiedDate": "2026-11-23",
+  "verifiedBy": "Official VVCE Syllabus Documents",
+  "status": "VERIFIED"
+}

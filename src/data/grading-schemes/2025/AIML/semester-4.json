@@ -1,0 +1,350 @@
+{
+  "batch": "2025",
+  "branch": "AIML",
+  "branchFull": "CSE (Artificial Intelligence & Machine Learning)",
+  "semester": 4,
+  "gradingSchemeId": "VVCE-2025",
+  "totalCredits": 20,
+  "subjects": [
+    {
+      "subjectCode": "1BITMA401",
+      "subjectName": "Optimization Techniques",
+      "credits": 4,
+      "courseType": "THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 2,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "III_and_IV_Semester_Scheme_&_Syllabus_2025_Batch.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "1BCIDA402",
+      "subjectName": "Design and Analysis of Algorithms",
+      "credits": 3,
+      "courseType": "THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "III_and_IV_Semester_Scheme_&_Syllabus_2025_Batch.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "1BCIML403",
+      "subjectName": "Machine Learning",
+      "credits": 3,
+      "courseType": "THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "III_and_IV_Semester_Scheme_&_Syllabus_2025_Batch.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "1BCISE404",
+      "subjectName": "Software Engineering and Project Management",
+      "credits": 3,
+      "courseType": "THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "III_and_IV_Semester_Scheme_&_Syllabus_2025_Batch.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "1BCIAL405",
+      "subjectName": "Design and Analysis of Algorithms Laboratory",
+      "credits": 2,
+      "courseType": "LAB",
+      "lectureHours": 0,
+      "tutorialHours": 0,
+      "practicalHours": 4,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "III_and_IV_Semester_Scheme_&_Syllabus_2025_Batch.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "1BCIML406",
+      "subjectName": "Machine Learning Laboratory",
+      "credits": 2,
+      "courseType": "LAB",
+      "lectureHours": 0,
+      "tutorialHours": 0,
+      "practicalHours": 4,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "III_and_IV_Semester_Scheme_&_Syllabus_2025_Batch.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "1BCIDO407",
+      "subjectName": "DevOps",
+      "credits": 2,
+      "courseType": "THEORY_LAB",
+      "lectureHours": 1,
+      "tutorialHours": 0,
+      "practicalHours": 2,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "III_and_IV_Semester_Scheme_&_Syllabus_2025_Batch.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "1BITBE408",
+      "subjectName": "Biology for IT Engineers",
+      "credits": 1,
+      "courseType": "THEORY",
+      "lectureHours": 1,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "III_and_IV_Semester_Scheme_&_Syllabus_2025_Batch.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "1BNSS401",
+      "subjectName": "National Service Scheme (NSS)",
+      "credits": 0,
+      "courseType": "ACTIVITY",
+      "lectureHours": 0,
+      "tutorialHours": 0,
+      "practicalHours": 2,
+      "isElective": true,
+      "electiveGroup": "MNC Activity",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "III_and_IV_Semester_Scheme_&_Syllabus_2025_Batch.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "1BNCC401",
+      "subjectName": "National Cadet Corps (NCC)",
+      "credits": 0,
+      "courseType": "ACTIVITY",
+      "lectureHours": 0,
+      "tutorialHours": 0,
+      "practicalHours": 2,
+      "isElective": true,
+      "electiveGroup": "MNC Activity",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "III_and_IV_Semester_Scheme_&_Syllabus_2025_Batch.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "1BPEK401",
+      "subjectName": "Physical Education (PE) (Sports and Athletics)",
+      "credits": 0,
+      "courseType": "ACTIVITY",
+      "lectureHours": 0,
+      "tutorialHours": 0,
+      "practicalHours": 2,
+      "isElective": true,
+      "electiveGroup": "MNC Activity",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "III_and_IV_Semester_Scheme_&_Syllabus_2025_Batch.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "1BYOG401",
+      "subjectName": "Yoga",
+      "credits": 0,
+      "courseType": "ACTIVITY",
+      "lectureHours": 0,
+      "tutorialHours": 0,
+      "practicalHours": 2,
+      "isElective": true,
+      "electiveGroup": "MNC Activity",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "III_and_IV_Semester_Scheme_&_Syllabus_2025_Batch.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "1BMUK401",
+      "subjectName": "Music",
+      "credits": 0,
+      "courseType": "ACTIVITY",
+      "lectureHours": 0,
+      "tutorialHours": 0,
+      "practicalHours": 2,
+      "isElective": true,
+      "electiveGroup": "MNC Activity",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "III_and_IV_Semester_Scheme_&_Syllabus_2025_Batch.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "1BSCPK401",
+      "subjectName": "Scientific Pranayama: Breath, Mind and Wellness",
+      "credits": 0,
+      "courseType": "ACTIVITY",
+      "lectureHours": 0,
+      "tutorialHours": 0,
+      "practicalHours": 2,
+      "isElective": true,
+      "electiveGroup": "MNC Activity",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "III_and_IV_Semester_Scheme_&_Syllabus_2025_Batch.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "1BMADS401",
+      "subjectName": "Additional Mathematics-IV for Computer Science Stream",
+      "credits": 0,
+      "courseType": "AUDIT",
+      "lectureHours": 2,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "III_and_IV_Semester_Scheme_&_Syllabus_2025_Batch.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "1BSLXX401",
+      "subjectName": "Skill Lab -II (Reflected in 8th semester Grade Card)",
+      "credits": 0,
+      "courseType": "LAB",
+      "lectureHours": 0,
+      "tutorialHours": 0,
+      "practicalHours": 2,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "III_and_IV_Semester_Scheme_&_Syllabus_2025_Batch.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    }
+  ],
+  "sourceDocument": "III_and_IV_Semester_Scheme_&_Syllabus_2025_Batch.pdf",
+  "verifiedDate": "2026-11-23",
+  "verifiedBy": "Official VVCE Syllabus Documents",
+  "status": "VERIFIED"
+}

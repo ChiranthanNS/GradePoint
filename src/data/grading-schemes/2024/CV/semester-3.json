@@ -1,0 +1,224 @@
+{
+  "batch": "2024",
+  "branch": "CV",
+  "branchFull": "Civil Engineering",
+  "semester": 3,
+  "gradingSchemeId": "VVCE-2024",
+  "totalCredits": 20,
+  "subjects": [
+    {
+      "subjectCode": "BMEMA301",
+      "subjectName": "Mathematics \u2013 III for CE stream",
+      "credits": 3,
+      "courseType": "THEORY",
+      "lectureHours": 2,
+      "tutorialHours": 2,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2024_SCHEME_&_SYLLABUS_III_&_IV_SEM_CV_Dept.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BCEMS302",
+      "subjectName": "Mechanics of Solids",
+      "credits": 3,
+      "courseType": "THEORY",
+      "lectureHours": 2,
+      "tutorialHours": 2,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2024_SCHEME_&_SYLLABUS_III_&_IV_SEM_CV_Dept.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BCEGE303",
+      "subjectName": "Geomatics Engineering",
+      "credits": 3,
+      "courseType": "THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2024_SCHEME_&_SYLLABUS_III_&_IV_SEM_CV_Dept.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BCEBM304",
+      "subjectName": "Building Materials and Earth Science",
+      "credits": 3,
+      "courseType": "THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2024_SCHEME_&_SYLLABUS_III_&_IV_SEM_CV_Dept.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BCESL305",
+      "subjectName": "Surveying Practice",
+      "credits": 1,
+      "courseType": "LAB",
+      "lectureHours": 0,
+      "tutorialHours": 0,
+      "practicalHours": 2,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2024_SCHEME_&_SYLLABUS_III_&_IV_SEM_CV_Dept.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BCEML306",
+      "subjectName": "Materials Testing and Geology Lab",
+      "credits": 1,
+      "courseType": "LAB",
+      "lectureHours": 0,
+      "tutorialHours": 0,
+      "practicalHours": 2,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2024_SCHEME_&_SYLLABUS_III_&_IV_SEM_CV_Dept.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BCEBD307",
+      "subjectName": "Building Planning and Drawing (AutoCAD & E Survey)",
+      "credits": 2,
+      "courseType": "THEORY_LAB",
+      "lectureHours": 1,
+      "tutorialHours": 0,
+      "practicalHours": 2,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2024_SCHEME_&_SYLLABUS_III_&_IV_SEM_CV_Dept.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BUHVK308",
+      "subjectName": "Universal Human Values",
+      "credits": 1,
+      "courseType": "THEORY",
+      "lectureHours": 1,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2024_SCHEME_&_SYLLABUS_III_&_IV_SEM_CV_Dept.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BCEAH309",
+      "subjectName": "Hydraulics",
+      "credits": 3,
+      "courseType": "THEORY",
+      "lectureHours": 2,
+      "tutorialHours": 2,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2024_SCHEME_&_SYLLABUS_III_&_IV_SEM_CV_Dept.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BSFHK301",
+      "subjectName": "NSS/ PE / Yoga/NCC/MUSIC",
+      "credits": 0,
+      "courseType": "ACTIVITY",
+      "lectureHours": 0,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2024_SCHEME_&_SYLLABUS_III_&_IV_SEM_CV_Dept.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    }
+  ],
+  "sourceDocument": "2024_SCHEME_&_SYLLABUS_III_&_IV_SEM_CV_Dept.pdf",
+  "verifiedDate": "2026-11-24",
+  "verifiedBy": "Official VVCE Syllabus Documents",
+  "status": "VERIFIED"
+}

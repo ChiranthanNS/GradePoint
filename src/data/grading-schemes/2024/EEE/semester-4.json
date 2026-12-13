@@ -1,0 +1,308 @@
+{
+  "batch": "2024",
+  "branch": "EEE",
+  "branchFull": "Electrical & Electronics Engineering",
+  "semester": 4,
+  "gradingSchemeId": "VVCE-2024",
+  "totalCredits": 20,
+  "subjects": [
+    {
+      "subjectCode": "BEEMA401",
+      "subjectName": "Mathematics IV for EEE",
+      "credits": 3,
+      "courseType": "THEORY",
+      "lectureHours": 2,
+      "tutorialHours": 2,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2024_Scheme_-_II_Year_Scheme_and_Detailed_Syllabus_18.10.2025.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BEETI402",
+      "subjectName": "Transformers and Induction Machines",
+      "credits": 3,
+      "courseType": "THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2024_Scheme_-_II_Year_Scheme_and_Detailed_Syllabus_18.10.2025.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BEEAM403",
+      "subjectName": "ARM Microcontroller",
+      "credits": 3,
+      "courseType": "THEORY",
+      "lectureHours": 2,
+      "tutorialHours": 2,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2024_Scheme_-_II_Year_Scheme_and_Detailed_Syllabus_18.10.2025.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BEEFT404",
+      "subjectName": "Electromagnetic Field Theory",
+      "credits": 3,
+      "courseType": "THEORY_LAB",
+      "lectureHours": 2,
+      "tutorialHours": 0,
+      "practicalHours": 2,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2024_Scheme_-_II_Year_Scheme_and_Detailed_Syllabus_18.10.2025.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BEETL405",
+      "subjectName": "Transformers and Induction Machines Laboratory",
+      "credits": 1,
+      "courseType": "LAB",
+      "lectureHours": 0,
+      "tutorialHours": 0,
+      "practicalHours": 2,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2024_Scheme_-_II_Year_Scheme_and_Detailed_Syllabus_18.10.2025.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BEEAL406",
+      "subjectName": "ARM Microcontroller Laboratory",
+      "credits": 1,
+      "courseType": "LAB",
+      "lectureHours": 0,
+      "tutorialHours": 0,
+      "practicalHours": 2,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2024_Scheme_-_II_Year_Scheme_and_Detailed_Syllabus_18.10.2025.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BEEMI407",
+      "subjectName": "Measurement and Instrumentation Laboratory",
+      "credits": 2,
+      "courseType": "THEORY_LAB",
+      "lectureHours": 1,
+      "tutorialHours": 0,
+      "practicalHours": 2,
+      "isElective": true,
+      "electiveGroup": "Ability Enhancement Course",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2024_Scheme_-_II_Year_Scheme_and_Detailed_Syllabus_18.10.2025.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BEEPY407",
+      "subjectName": "Application of Python for Electrical Engineering",
+      "credits": 2,
+      "courseType": "THEORY_LAB",
+      "lectureHours": 1,
+      "tutorialHours": 0,
+      "practicalHours": 2,
+      "isElective": true,
+      "electiveGroup": "Ability Enhancement Course",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2024_Scheme_-_II_Year_Scheme_and_Detailed_Syllabus_18.10.2025.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BEEPD407",
+      "subjectName": "PCB Design",
+      "credits": 2,
+      "courseType": "THEORY_LAB",
+      "lectureHours": 1,
+      "tutorialHours": 0,
+      "practicalHours": 2,
+      "isElective": true,
+      "electiveGroup": "Ability Enhancement Course",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2024_Scheme_-_II_Year_Scheme_and_Detailed_Syllabus_18.10.2025.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BEEED407",
+      "subjectName": "Introduction to Computer Aided Electrical Drawing",
+      "credits": 2,
+      "courseType": "THEORY_LAB",
+      "lectureHours": 1,
+      "tutorialHours": 0,
+      "practicalHours": 2,
+      "isElective": true,
+      "electiveGroup": "Ability Enhancement Course",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2024_Scheme_-_II_Year_Scheme_and_Detailed_Syllabus_18.10.2025.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BEEBE408",
+      "subjectName": "Biology for Electrical Engineers",
+      "credits": 1,
+      "courseType": "THEORY",
+      "lectureHours": 1,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2024_Scheme_-_II_Year_Scheme_and_Detailed_Syllabus_18.10.2025.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BEEPG409",
+      "subjectName": "Electrical Power Generation, Transmission and Distribution",
+      "credits": 3,
+      "courseType": "THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2024_Scheme_-_II_Year_Scheme_and_Detailed_Syllabus_18.10.2025.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BMADK401",
+      "subjectName": "Additional Mathematics - IV",
+      "credits": 0,
+      "courseType": "AUDIT",
+      "lectureHours": 2,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2024_Scheme_-_II_Year_Scheme_and_Detailed_Syllabus_18.10.2025.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BSFHK401",
+      "subjectName": "NSS/ PE / Yoga/NCC/MUSIC",
+      "credits": 0,
+      "courseType": "ACTIVITY",
+      "lectureHours": 0,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2024_Scheme_-_II_Year_Scheme_and_Detailed_Syllabus_18.10.2025.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    }
+  ],
+  "sourceDocument": "2024_Scheme_-_II_Year_Scheme_and_Detailed_Syllabus_18.10.2025.pdf",
+  "verifiedDate": "2026-11-24",
+  "verifiedBy": "Official VVCE Syllabus Documents",
+  "status": "VERIFIED"
+}

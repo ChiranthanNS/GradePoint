@@ -1,0 +1,24 @@
+{
+  "policyId": "vvce-2022-unverified-draft",
+  "schemeId": "VVCE-2022",
+  "admissionBatch": "2022",
+  "effectiveAcademicYear": null,
+  "applicableBranches": null,
+  "applicableCourseTypes": null,
+  "policyVersion": "1.0.0",
+  "verificationStatus": "UNVERIFIED",
+  "sourceDocument": null,
+  "sourcePageOrSection": null,
+  "categories": {
+    "gradeThresholds": { "verificationStatus": "UNVERIFIED", "sourceDocument": null, "sourcePageOrSection": null },
+    "gradePointMapping": { "verificationStatus": "UNVERIFIED", "sourceDocument": null, "sourcePageOrSection": null },
+    "cieSeePassingRequirements": { "verificationStatus": "UNVERIFIED", "sourceDocument": null, "sourcePageOrSection": null },
+    "overallPassingRequirements": { "verificationStatus": "UNVERIFIED", "sourceDocument": null, "sourcePageOrSection": null },
+    "assessmentComponents": { "verificationStatus": "UNVERIFIED", "sourceDocument": null, "sourcePageOrSection": null },
+    "sgpaCgpaRules": { "verificationStatus": "UNVERIFIED", "sourceDocument": null, "sourcePageOrSection": null },
+    "roundingPrecision": { "verificationStatus": "UNVERIFIED", "sourceDocument": null, "sourcePageOrSection": null },
+    "absentFailedTreatment": { "verificationStatus": "UNVERIFIED", "sourceDocument": null, "sourcePageOrSection": null },
+    "backlogRepeatTreatment": { "verificationStatus": "UNVERIFIED", "sourceDocument": null, "sourcePageOrSection": null },
+    "degreeClassification": { "verificationStatus": "UNVERIFIED", "sourceDocument": null, "sourcePageOrSection": null }
+  }
+}

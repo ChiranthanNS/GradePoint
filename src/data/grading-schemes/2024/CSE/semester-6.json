@@ -1,0 +1,329 @@
+{
+  "batch": "2024",
+  "branch": "CSE",
+  "branchFull": "Computer Science & Engineering",
+  "semester": 6,
+  "gradingSchemeId": "VVCE-2024",
+  "totalCredits": 21,
+  "subjects": [
+    {
+      "subjectCode": "BCSSS601",
+      "subjectName": "System Software and Compiler Design",
+      "credits": 4,
+      "courseType": "THEORY",
+      "lectureHours": 4,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "FINALIZED_CSE_2024_SCHEME_SYLLABUS_V-VI_SEM.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BCSML602",
+      "subjectName": "Machine Learning",
+      "credits": 3,
+      "courseType": "THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "FINALIZED_CSE_2024_SCHEME_SYLLABUS_V-VI_SEM.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BCSXX603",
+      "subjectName": "Addon Course",
+      "credits": 2,
+      "courseType": "THEORY",
+      "lectureHours": 2,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "FINALIZED_CSE_2024_SCHEME_SYLLABUS_V-VI_SEM.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BCSCC604",
+      "subjectName": "Cloud Computing",
+      "credits": 3,
+      "courseType": "ELECTIVE_THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": true,
+      "electiveGroup": "Professional Elective-II",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "FINALIZED_CSE_2024_SCHEME_SYLLABUS_V-VI_SEM.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BCSCS604",
+      "subjectName": "Cyber Security and Forensics",
+      "credits": 3,
+      "courseType": "ELECTIVE_THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": true,
+      "electiveGroup": "Professional Elective-II",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "FINALIZED_CSE_2024_SCHEME_SYLLABUS_V-VI_SEM.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BCSGA604",
+      "subjectName": "Generative AI",
+      "credits": 3,
+      "courseType": "ELECTIVE_THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": true,
+      "electiveGroup": "Professional Elective-II",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "FINALIZED_CSE_2024_SCHEME_SYLLABUS_V-VI_SEM.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BCSML605",
+      "subjectName": "Machine Learning Laboratory",
+      "credits": 2,
+      "courseType": "LAB",
+      "lectureHours": 0,
+      "tutorialHours": 0,
+      "practicalHours": 4,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "FINALIZED_CSE_2024_SCHEME_SYLLABUS_V-VI_SEM.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BCSRL606",
+      "subjectName": "React Programming Laboratory",
+      "credits": 2,
+      "courseType": "LAB",
+      "lectureHours": 0,
+      "tutorialHours": 0,
+      "practicalHours": 4,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "FINALIZED_CSE_2024_SCHEME_SYLLABUS_V-VI_SEM.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BCSPR607",
+      "subjectName": "Major Project Phase \u2013 I",
+      "credits": 2,
+      "courseType": "PROJECT",
+      "lectureHours": 0,
+      "tutorialHours": 2,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "FINALIZED_CSE_2024_SCHEME_SYLLABUS_V-VI_SEM.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BCIML608",
+      "subjectName": "Introduction to Machine Learning",
+      "credits": 3,
+      "courseType": "ELECTIVE_THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": true,
+      "electiveGroup": "Open Elective-II",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "FINALIZED_CSE_2024_SCHEME_SYLLABUS_V-VI_SEM.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BCSCC608",
+      "subjectName": "Fundamentals of Cloud Computing",
+      "credits": 3,
+      "courseType": "ELECTIVE_THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": true,
+      "electiveGroup": "Open Elective-II",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "FINALIZED_CSE_2024_SCHEME_SYLLABUS_V-VI_SEM.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BISFS608",
+      "subjectName": "Introduction to Full Stack Development",
+      "credits": 3,
+      "courseType": "ELECTIVE_THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": true,
+      "electiveGroup": "Open Elective-II",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "FINALIZED_CSE_2024_SCHEME_SYLLABUS_V-VI_SEM.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BISOS608",
+      "subjectName": "Introduction to Operating System",
+      "credits": 3,
+      "courseType": "ELECTIVE_THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": true,
+      "electiveGroup": "Open Elective-II",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "FINALIZED_CSE_2024_SCHEME_SYLLABUS_V-VI_SEM.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BIKSK601",
+      "subjectName": "Indian Knowledge Systems",
+      "credits": 0,
+      "courseType": "AUDIT",
+      "lectureHours": 1,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "FINALIZED_CSE_2024_SCHEME_SYLLABUS_V-VI_SEM.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BSFHK601",
+      "subjectName": "NSS/ PE / Yoga/NCC/Music",
+      "credits": 0,
+      "courseType": "ACTIVITY",
+      "lectureHours": 0,
+      "tutorialHours": 0,
+      "practicalHours": 2,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "FINALIZED_CSE_2024_SCHEME_SYLLABUS_V-VI_SEM.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    }
+  ],
+  "sourceDocument": "FINALIZED_CSE_2024_SCHEME_SYLLABUS_V-VI_SEM.pdf",
+  "verifiedDate": "2026-11-23",
+  "verifiedBy": "Official VVCE Syllabus Documents",
+  "status": "VERIFIED"
+}

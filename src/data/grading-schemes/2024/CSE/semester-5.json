@@ -1,0 +1,350 @@
+{
+  "batch": "2024",
+  "branch": "CSE",
+  "branchFull": "Computer Science & Engineering",
+  "semester": 5,
+  "gradingSchemeId": "VVCE-2024",
+  "totalCredits": 23,
+  "subjects": [
+    {
+      "subjectCode": "BMEEK501",
+      "subjectName": "Management and Engineering Economics",
+      "credits": 3,
+      "courseType": "THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "FINALIZED_CSE_2024_SCHEME_SYLLABUS_V-VI_SEM.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BCSCN502",
+      "subjectName": "Computer Networks",
+      "credits": 3,
+      "courseType": "THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "FINALIZED_CSE_2024_SCHEME_SYLLABUS_V-VI_SEM.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BCSAT503",
+      "subjectName": "Automata Theory",
+      "credits": 4,
+      "courseType": "THEORY",
+      "lectureHours": 4,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "FINALIZED_CSE_2024_SCHEME_SYLLABUS_V-VI_SEM.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BCSCR504",
+      "subjectName": "Cryptography and Network Security",
+      "credits": 3,
+      "courseType": "ELECTIVE_THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": true,
+      "electiveGroup": "Professional Elective-I",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "FINALIZED_CSE_2024_SCHEME_SYLLABUS_V-VI_SEM.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BCSDM504",
+      "subjectName": "Data Mining and Data Warehousing",
+      "credits": 3,
+      "courseType": "ELECTIVE_THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": true,
+      "electiveGroup": "Professional Elective-I",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "FINALIZED_CSE_2024_SCHEME_SYLLABUS_V-VI_SEM.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BCSPE504",
+      "subjectName": "Prompt Engineering",
+      "credits": 3,
+      "courseType": "ELECTIVE_THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": true,
+      "electiveGroup": "Professional Elective-I",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "FINALIZED_CSE_2024_SCHEME_SYLLABUS_V-VI_SEM.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BCSCL505",
+      "subjectName": "Computer Networks Laboratory",
+      "credits": 2,
+      "courseType": "LAB",
+      "lectureHours": 0,
+      "tutorialHours": 0,
+      "practicalHours": 4,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "FINALIZED_CSE_2024_SCHEME_SYLLABUS_V-VI_SEM.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BCSDL506",
+      "subjectName": "DevOps Laboratory",
+      "credits": 2,
+      "courseType": "LAB",
+      "lectureHours": 0,
+      "tutorialHours": 0,
+      "practicalHours": 4,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "FINALIZED_CSE_2024_SCHEME_SYLLABUS_V-VI_SEM.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BCSFS507",
+      "subjectName": "Full Stack Development",
+      "credits": 2,
+      "courseType": "THEORY_LAB",
+      "lectureHours": 1,
+      "tutorialHours": 0,
+      "practicalHours": 2,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "FINALIZED_CSE_2024_SCHEME_SYLLABUS_V-VI_SEM.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BCIAI508",
+      "subjectName": "Basics of Artificial Intelligence",
+      "credits": 3,
+      "courseType": "ELECTIVE_THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": true,
+      "electiveGroup": "Open Elective-I",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "FINALIZED_CSE_2024_SCHEME_SYLLABUS_V-VI_SEM.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BCSDS508",
+      "subjectName": "Introduction to Data Structures",
+      "credits": 3,
+      "courseType": "ELECTIVE_THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": true,
+      "electiveGroup": "Open Elective-I",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "FINALIZED_CSE_2024_SCHEME_SYLLABUS_V-VI_SEM.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BCSPE508",
+      "subjectName": "Basics of Prompt Engineering",
+      "credits": 3,
+      "courseType": "ELECTIVE_THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": true,
+      "electiveGroup": "Open Elective-I",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "FINALIZED_CSE_2024_SCHEME_SYLLABUS_V-VI_SEM.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BISDB508",
+      "subjectName": "Introduction to Database Management System",
+      "credits": 3,
+      "courseType": "ELECTIVE_THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": true,
+      "electiveGroup": "Open Elective-I",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "FINALIZED_CSE_2024_SCHEME_SYLLABUS_V-VI_SEM.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BRIPK509",
+      "subjectName": "Research Methodology & Intellectual Property Rights",
+      "credits": 1,
+      "courseType": "THEORY",
+      "lectureHours": 1,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "FINALIZED_CSE_2024_SCHEME_SYLLABUS_V-VI_SEM.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BENSK501",
+      "subjectName": "Environmental Studies",
+      "credits": 0,
+      "courseType": "AUDIT",
+      "lectureHours": 1,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "FINALIZED_CSE_2024_SCHEME_SYLLABUS_V-VI_SEM.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BSFHK501",
+      "subjectName": "NSS/ PE / Yoga/NCC/Music",
+      "credits": 0,
+      "courseType": "ACTIVITY",
+      "lectureHours": 0,
+      "tutorialHours": 0,
+      "practicalHours": 2,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "FINALIZED_CSE_2024_SCHEME_SYLLABUS_V-VI_SEM.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    }
+  ],
+  "sourceDocument": "FINALIZED_CSE_2024_SCHEME_SYLLABUS_V-VI_SEM.pdf",
+  "verifiedDate": "2026-11-23",
+  "verifiedBy": "Official VVCE Syllabus Documents",
+  "status": "VERIFIED"
+}

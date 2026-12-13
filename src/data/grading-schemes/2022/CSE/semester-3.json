@@ -1,0 +1,287 @@
+{
+  "batch": "2022",
+  "branch": "CSE",
+  "branchFull": "Computer Science & Engineering",
+  "semester": 3,
+  "gradingSchemeId": "VVCE-2022",
+  "totalCredits": 20,
+  "subjects": [
+    {
+      "subjectCode": "BCSMA301",
+      "subjectName": "Transforms, Partial Differential Equations and Combinatorics",
+      "credits": 3,
+      "courseType": "THEORY",
+      "lectureHours": 2,
+      "tutorialHours": 2,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "Updated_3rd_and_4th_Sem_2022_Scheme_and_Syllabus.pdf",
+      "curriculumVersion": "2022 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BCSCO302",
+      "subjectName": "Digital Design and Computer Organization",
+      "credits": 4,
+      "courseType": "THEORY_LAB",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 2,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "Updated_3rd_and_4th_Sem_2022_Scheme_and_Syllabus.pdf",
+      "curriculumVersion": "2022 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BCSDS303",
+      "subjectName": "Data Structures and its Applications",
+      "credits": 4,
+      "courseType": "THEORY_LAB",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 2,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "Updated_3rd_and_4th_Sem_2022_Scheme_and_Syllabus.pdf",
+      "curriculumVersion": "2022 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BCSOS304",
+      "subjectName": "Operating System",
+      "credits": 3,
+      "courseType": "THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "Updated_3rd_and_4th_Sem_2022_Scheme_and_Syllabus.pdf",
+      "curriculumVersion": "2022 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BGPEK305",
+      "subjectName": "General Proficiency Enhancement Course \u2013 I",
+      "credits": 1,
+      "courseType": "THEORY",
+      "lectureHours": 0,
+      "tutorialHours": 2,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "Updated_3rd_and_4th_Sem_2022_Scheme_and_Syllabus.pdf",
+      "curriculumVersion": "2022 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BUHVK306",
+      "subjectName": "Universal Human Values",
+      "credits": 2,
+      "courseType": "THEORY",
+      "lectureHours": 2,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "Updated_3rd_and_4th_Sem_2022_Scheme_and_Syllabus.pdf",
+      "curriculumVersion": "2022 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BCSAW317",
+      "subjectName": "Advanced Web Programming Laboratory",
+      "credits": 2,
+      "courseType": "ELECTIVE_LAB",
+      "lectureHours": 0,
+      "tutorialHours": 0,
+      "practicalHours": 4,
+      "isElective": true,
+      "electiveGroup": "Professional Elective-I",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "Updated_3rd_and_4th_Sem_2022_Scheme_and_Syllabus.pdf",
+      "curriculumVersion": "2022 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BCSAP317",
+      "subjectName": "Advanced Python Programming Laboratory",
+      "credits": 2,
+      "courseType": "ELECTIVE_LAB",
+      "lectureHours": 0,
+      "tutorialHours": 0,
+      "practicalHours": 4,
+      "isElective": true,
+      "electiveGroup": "Professional Elective-I",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "Updated_3rd_and_4th_Sem_2022_Scheme_and_Syllabus.pdf",
+      "curriculumVersion": "2022 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BCSAJ317",
+      "subjectName": "Advanced Java Programming Laboratory",
+      "credits": 2,
+      "courseType": "ELECTIVE_LAB",
+      "lectureHours": 0,
+      "tutorialHours": 0,
+      "practicalHours": 4,
+      "isElective": true,
+      "electiveGroup": "Professional Elective-I",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "Updated_3rd_and_4th_Sem_2022_Scheme_and_Syllabus.pdf",
+      "curriculumVersion": "2022 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BITTP308",
+      "subjectName": "Technical Proficiency Enhancement Course- I",
+      "credits": 1,
+      "courseType": "LAB",
+      "lectureHours": 0,
+      "tutorialHours": 0,
+      "practicalHours": 2,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "Updated_3rd_and_4th_Sem_2022_Scheme_and_Syllabus.pdf",
+      "curriculumVersion": "2022 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BNSSK309",
+      "subjectName": "National Service Scheme (NSS)",
+      "credits": 0,
+      "courseType": "ACTIVITY",
+      "lectureHours": 0,
+      "tutorialHours": 0,
+      "practicalHours": 2,
+      "isElective": true,
+      "electiveGroup": "NSS/PE/Yoga",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "Updated_3rd_and_4th_Sem_2022_Scheme_and_Syllabus.pdf",
+      "curriculumVersion": "2022 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BPEDK309",
+      "subjectName": "Physical Education (PE) (Sports and Athletics)",
+      "credits": 0,
+      "courseType": "ACTIVITY",
+      "lectureHours": 0,
+      "tutorialHours": 0,
+      "practicalHours": 2,
+      "isElective": true,
+      "electiveGroup": "NSS/PE/Yoga",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "Updated_3rd_and_4th_Sem_2022_Scheme_and_Syllabus.pdf",
+      "curriculumVersion": "2022 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BYOGK309",
+      "subjectName": "Yoga",
+      "credits": 0,
+      "courseType": "ACTIVITY",
+      "lectureHours": 0,
+      "tutorialHours": 0,
+      "practicalHours": 2,
+      "isElective": true,
+      "electiveGroup": "NSS/PE/Yoga",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "Updated_3rd_and_4th_Sem_2022_Scheme_and_Syllabus.pdf",
+      "curriculumVersion": "2022 Scheme",
+      "status": "VERIFIED"
+    }
+  ],
+  "sourceDocument": "Updated_3rd_and_4th_Sem_2022_Scheme_and_Syllabus.pdf",
+  "verifiedDate": "2026-11-23",
+  "verifiedBy": "Official VVCE Syllabus Documents",
+  "status": "VERIFIED"
+}

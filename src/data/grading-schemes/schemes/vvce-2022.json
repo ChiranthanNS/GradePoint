@@ -1,0 +1,18 @@
+{
+  "schemeId": "VVCE-2022",
+  "schemeName": "VVCE Autonomous 2022 Scheme",
+  "applicableBatches": ["2022", "2023"],
+  "thresholds": [
+    { "grade": "O", "gradePoint": 10, "minimumMarks": 90 },
+    { "grade": "A+", "gradePoint": 9, "minimumMarks": 80 },
+    { "grade": "A", "gradePoint": 8, "minimumMarks": 70 },
+    { "grade": "B+", "gradePoint": 7, "minimumMarks": 60 },
+    { "grade": "B", "gradePoint": 6, "minimumMarks": 55 },
+    { "grade": "C", "gradePoint": 5, "minimumMarks": 50 },
+    { "grade": "P", "gradePoint": 4, "minimumMarks": 40 },
+    { "grade": "F", "gradePoint": 0, "minimumMarks": 0 }
+  ],
+  "verifiedDate": null,
+  "sourceDocument": "Pending Autonomous Academic Regulations Handbook (Initial Owner Requirements)",
+  "status": "UNVERIFIED"
+}

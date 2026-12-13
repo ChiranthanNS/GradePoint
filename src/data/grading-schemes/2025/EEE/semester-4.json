@@ -1,0 +1,413 @@
+{
+  "batch": "2025",
+  "branch": "EEE",
+  "branchFull": "Electrical & Electronics Engineering",
+  "semester": 4,
+  "gradingSchemeId": "VVCE-2025",
+  "totalCredits": 20,
+  "subjects": [
+    {
+      "subjectCode": "1BEEMA401",
+      "subjectName": "Probability Theory & Complex Analysis",
+      "credits": 3,
+      "courseType": "THEORY",
+      "lectureHours": 2,
+      "tutorialHours": 2,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2025_Merged_S&S_25.09.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "1BEEDS402",
+      "subjectName": "DC Machines and Synchronous Machines",
+      "credits": 3,
+      "courseType": "THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2025_Merged_S&S_25.09.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "1BEEMC403",
+      "subjectName": "Microcontroller",
+      "credits": 3,
+      "courseType": "THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2025_Merged_S&S_25.09.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "1BEEFT404",
+      "subjectName": "Electromagnetic Field Theory",
+      "credits": 3,
+      "courseType": "THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2025_Merged_S&S_25.09.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "1BEEDL405",
+      "subjectName": "DC Machines and Synchronous Machines Laboratory",
+      "credits": 1,
+      "courseType": "LAB",
+      "lectureHours": 0,
+      "tutorialHours": 0,
+      "practicalHours": 2,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2025_Merged_S&S_25.09.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "1BEEML406",
+      "subjectName": "Microcontroller Laboratory",
+      "credits": 1,
+      "courseType": "LAB",
+      "lectureHours": 0,
+      "tutorialHours": 0,
+      "practicalHours": 2,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2025_Merged_S&S_25.09.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "1BEEMI407",
+      "subjectName": "Measurement and Instrumentation Laboratory",
+      "credits": 2,
+      "courseType": "THEORY_LAB",
+      "lectureHours": 1,
+      "tutorialHours": 0,
+      "practicalHours": 2,
+      "isElective": true,
+      "electiveGroup": "Ability Enhancement Course",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2025_Merged_S&S_25.09.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "1BEEPY407",
+      "subjectName": "Application of Python for Electrical Engineering",
+      "credits": 2,
+      "courseType": "THEORY_LAB",
+      "lectureHours": 1,
+      "tutorialHours": 0,
+      "practicalHours": 2,
+      "isElective": true,
+      "electiveGroup": "Ability Enhancement Course",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2025_Merged_S&S_25.09.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "1BEEED407",
+      "subjectName": "Introduction to Computer Aided Electrical Drawing",
+      "credits": 2,
+      "courseType": "THEORY_LAB",
+      "lectureHours": 1,
+      "tutorialHours": 0,
+      "practicalHours": 2,
+      "isElective": true,
+      "electiveGroup": "Ability Enhancement Course",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2025_Merged_S&S_25.09.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "1BEEBE408",
+      "subjectName": "Biology for Electrical Engineers",
+      "credits": 1,
+      "courseType": "THEORY",
+      "lectureHours": 1,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2025_Merged_S&S_25.09.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "1BEEPG409",
+      "subjectName": "Electrical Power Generation, Transmission and Distribution",
+      "credits": 3,
+      "courseType": "THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2025_Merged_S&S_25.09.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "1BNSSK401",
+      "subjectName": "National Service Scheme (NSS)",
+      "credits": 0,
+      "courseType": "ACTIVITY",
+      "lectureHours": 0,
+      "tutorialHours": 0,
+      "practicalHours": 2,
+      "isElective": true,
+      "electiveGroup": "MNC Activity",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2025_Merged_S&S_25.09.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "1BNCCK401",
+      "subjectName": "National Cadet Corps (NCC)",
+      "credits": 0,
+      "courseType": "ACTIVITY",
+      "lectureHours": 0,
+      "tutorialHours": 0,
+      "practicalHours": 2,
+      "isElective": true,
+      "electiveGroup": "MNC Activity",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2025_Merged_S&S_25.09.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "1BPHEK401",
+      "subjectName": "Physical Education (PE) (Sports and Athletics)",
+      "credits": 0,
+      "courseType": "ACTIVITY",
+      "lectureHours": 0,
+      "tutorialHours": 0,
+      "practicalHours": 2,
+      "isElective": true,
+      "electiveGroup": "MNC Activity",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2025_Merged_S&S_25.09.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "1BYOGK401",
+      "subjectName": "Yoga",
+      "credits": 0,
+      "courseType": "ACTIVITY",
+      "lectureHours": 0,
+      "tutorialHours": 0,
+      "practicalHours": 2,
+      "isElective": true,
+      "electiveGroup": "MNC Activity",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2025_Merged_S&S_25.09.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "1BMUSK401",
+      "subjectName": "Music",
+      "credits": 0,
+      "courseType": "ACTIVITY",
+      "lectureHours": 0,
+      "tutorialHours": 0,
+      "practicalHours": 2,
+      "isElective": true,
+      "electiveGroup": "MNC Activity",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2025_Merged_S&S_25.09.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "1BSCPK401",
+      "subjectName": "Scientific Pranayama",
+      "credits": 0,
+      "courseType": "ACTIVITY",
+      "lectureHours": 0,
+      "tutorialHours": 0,
+      "practicalHours": 2,
+      "isElective": true,
+      "electiveGroup": "MNC Activity",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2025_Merged_S&S_25.09.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "1BMADE401",
+      "subjectName": "Additional Mathematics-IV for EEE and ECE",
+      "credits": 0,
+      "courseType": "AUDIT",
+      "lectureHours": 2,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2025_Merged_S&S_25.09.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "1BSLPL401",
+      "subjectName": "Skill Lab -II - Programmable Logic Controllers (reflected in 8th semester Grade Card)",
+      "credits": 0,
+      "courseType": "LAB",
+      "lectureHours": 0,
+      "tutorialHours": 0,
+      "practicalHours": 2,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2025_Merged_S&S_25.09.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    }
+  ],
+  "sourceDocument": "2025_Merged_S&S_25.09.pdf",
+  "verifiedDate": "2026-11-24",
+  "verifiedBy": "Official VVCE Syllabus Documents",
+  "status": "VERIFIED"
+}

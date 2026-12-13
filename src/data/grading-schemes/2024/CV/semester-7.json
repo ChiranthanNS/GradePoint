@@ -1,0 +1,371 @@
+{
+  "batch": "2024",
+  "branch": "CV",
+  "branchFull": "Civil Engineering",
+  "semester": 7,
+  "gradingSchemeId": "VVCE-2024",
+  "totalCredits": 20,
+  "subjects": [
+    {
+      "subjectCode": "BCEPS701",
+      "subjectName": "Design of PSC Structures",
+      "credits": 3,
+      "courseType": "THEORY",
+      "lectureHours": 2,
+      "tutorialHours": 2,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2024_SCHEME_&_SYLLABUS_III_&_IV_SEM_CV_Dept.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BCEMC702",
+      "subjectName": "Mastering the Art of Construction",
+      "credits": 3,
+      "courseType": "THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2024_SCHEME_&_SYLLABUS_III_&_IV_SEM_CV_Dept.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BCERR703",
+      "subjectName": "Repair and Rehabilitation of Structure",
+      "credits": 3,
+      "courseType": "ELECTIVE_THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": true,
+      "electiveGroup": "Professional Elective-III",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2024_SCHEME_&_SYLLABUS_III_&_IV_SEM_CV_Dept.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BCESW703",
+      "subjectName": "Solid Waste Management",
+      "credits": 3,
+      "courseType": "ELECTIVE_THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": true,
+      "electiveGroup": "Professional Elective-III",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2024_SCHEME_&_SYLLABUS_III_&_IV_SEM_CV_Dept.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BCERE703",
+      "subjectName": "Reinforced Earth and Geosynthetics",
+      "credits": 3,
+      "courseType": "ELECTIVE_THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": true,
+      "electiveGroup": "Professional Elective-III",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2024_SCHEME_&_SYLLABUS_III_&_IV_SEM_CV_Dept.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BCEGH703",
+      "subjectName": "Groundwater Hydraulics",
+      "credits": 3,
+      "courseType": "ELECTIVE_THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": true,
+      "electiveGroup": "Professional Elective-III",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2024_SCHEME_&_SYLLABUS_III_&_IV_SEM_CV_Dept.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BCESM703",
+      "subjectName": "Structural Health Monitoring",
+      "credits": 3,
+      "courseType": "ELECTIVE_THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": true,
+      "electiveGroup": "Professional Elective-III",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2024_SCHEME_&_SYLLABUS_III_&_IV_SEM_CV_Dept.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BCECM713",
+      "subjectName": "Applications of Surveying in Constructions and Mining",
+      "credits": 3,
+      "courseType": "ELECTIVE_THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": true,
+      "electiveGroup": "Professional Elective-III",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2024_SCHEME_&_SYLLABUS_III_&_IV_SEM_CV_Dept.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BCETE713",
+      "subjectName": "Traffic Engineering",
+      "credits": 3,
+      "courseType": "ELECTIVE_THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": true,
+      "electiveGroup": "Professional Elective-III",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2024_SCHEME_&_SYLLABUS_III_&_IV_SEM_CV_Dept.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BCEPS704",
+      "subjectName": "Prefabricated Structure",
+      "credits": 3,
+      "courseType": "ELECTIVE_THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": true,
+      "electiveGroup": "Professional Elective-IV",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2024_SCHEME_&_SYLLABUS_III_&_IV_SEM_CV_Dept.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BCEAP704",
+      "subjectName": "Air Pollution and its Control",
+      "credits": 3,
+      "courseType": "ELECTIVE_THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": true,
+      "electiveGroup": "Professional Elective-IV",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2024_SCHEME_&_SYLLABUS_III_&_IV_SEM_CV_Dept.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BCEEG704",
+      "subjectName": "Earthquake Geotechnical Engineering",
+      "credits": 3,
+      "courseType": "ELECTIVE_THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": true,
+      "electiveGroup": "Professional Elective-IV",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2024_SCHEME_&_SYLLABUS_III_&_IV_SEM_CV_Dept.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BCEIW704",
+      "subjectName": "Integrated Watershed management",
+      "credits": 3,
+      "courseType": "ELECTIVE_THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": true,
+      "electiveGroup": "Professional Elective-IV",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2024_SCHEME_&_SYLLABUS_III_&_IV_SEM_CV_Dept.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BCEDB704",
+      "subjectName": "Design of Bridges",
+      "credits": 3,
+      "courseType": "ELECTIVE_THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": true,
+      "electiveGroup": "Professional Elective-IV",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2024_SCHEME_&_SYLLABUS_III_&_IV_SEM_CV_Dept.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BCEDM704",
+      "subjectName": "Digital mapping & Land Surveying",
+      "credits": 3,
+      "courseType": "ELECTIVE_THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": true,
+      "electiveGroup": "Professional Elective-IV",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2024_SCHEME_&_SYLLABUS_III_&_IV_SEM_CV_Dept.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BCEPM704",
+      "subjectName": "Pavement Materials and Construction",
+      "credits": 3,
+      "courseType": "ELECTIVE_THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": true,
+      "electiveGroup": "Professional Elective-IV",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2024_SCHEME_&_SYLLABUS_III_&_IV_SEM_CV_Dept.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BCEPR705",
+      "subjectName": "Major Project Phase \u2013 II",
+      "credits": 8,
+      "courseType": "PROJECT",
+      "lectureHours": 0,
+      "tutorialHours": 0,
+      "practicalHours": 2,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2024_SCHEME_&_SYLLABUS_III_&_IV_SEM_CV_Dept.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    }
+  ],
+  "sourceDocument": "2024_SCHEME_&_SYLLABUS_III_&_IV_SEM_CV_Dept.pdf",
+  "verifiedDate": "2026-11-24",
+  "verifiedBy": "Official VVCE Syllabus Documents",
+  "status": "VERIFIED"
+}

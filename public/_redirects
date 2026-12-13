@@ -1,0 +1,5 @@
+# Cloudflare Pages Redirects Configuration
+# Developed by: Wisdom Greatness
+
+# SPA fallback - redirect all non-existent routes to index.html
+/* /index.html 200

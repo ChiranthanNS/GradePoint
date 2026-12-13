@@ -1,0 +1,413 @@
+{
+  "batch": "2025",
+  "branch": "EEE",
+  "branchFull": "Electrical & Electronics Engineering",
+  "semester": 3,
+  "gradingSchemeId": "VVCE-2025",
+  "totalCredits": 20,
+  "subjects": [
+    {
+      "subjectCode": "1BEEMA301",
+      "subjectName": "Transforms Calculus, PDE & Statistical Method",
+      "credits": 3,
+      "courseType": "THEORY",
+      "lectureHours": 2,
+      "tutorialHours": 2,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2025_Merged_S&S_25.09.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "1BEEAC302",
+      "subjectName": "Analog Electronic Circuits",
+      "credits": 3,
+      "courseType": "THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2025_Merged_S&S_25.09.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "1BEETI303",
+      "subjectName": "Transformers and Induction Machines",
+      "credits": 3,
+      "courseType": "THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2025_Merged_S&S_25.09.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "1BEEEC304",
+      "subjectName": "Electrical Circuit Analysis",
+      "credits": 3,
+      "courseType": "THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2025_Merged_S&S_25.09.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "1BEEAL305",
+      "subjectName": "Analog Electronic Circuits Laboratory",
+      "credits": 1,
+      "courseType": "LAB",
+      "lectureHours": 0,
+      "tutorialHours": 0,
+      "practicalHours": 2,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2025_Merged_S&S_25.09.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "1BEETL306",
+      "subjectName": "Transformers and Induction Machines Laboratory",
+      "credits": 1,
+      "courseType": "LAB",
+      "lectureHours": 0,
+      "tutorialHours": 0,
+      "practicalHours": 2,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2025_Merged_S&S_25.09.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "1BEEPS307",
+      "subjectName": "Simulation of Electric Circuits using P Spice",
+      "credits": 2,
+      "courseType": "THEORY_LAB",
+      "lectureHours": 1,
+      "tutorialHours": 0,
+      "practicalHours": 2,
+      "isElective": true,
+      "electiveGroup": "Ability Enhancement Course",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2025_Merged_S&S_25.09.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "1BEEEI307",
+      "subjectName": "Embedded Systems and IoT",
+      "credits": 2,
+      "courseType": "THEORY_LAB",
+      "lectureHours": 1,
+      "tutorialHours": 0,
+      "practicalHours": 2,
+      "isElective": true,
+      "electiveGroup": "Ability Enhancement Course",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2025_Merged_S&S_25.09.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "1BEEDE307",
+      "subjectName": "Digital Electronics Laboratory",
+      "credits": 2,
+      "courseType": "THEORY_LAB",
+      "lectureHours": 1,
+      "tutorialHours": 0,
+      "practicalHours": 2,
+      "isElective": true,
+      "electiveGroup": "Ability Enhancement Course",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2025_Merged_S&S_25.09.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "1BUHVK308",
+      "subjectName": "Universal Human Values",
+      "credits": 1,
+      "courseType": "THEORY",
+      "lectureHours": 1,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2025_Merged_S&S_25.09.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "1BEEDE309",
+      "subjectName": "Digital Electronics Circuits",
+      "credits": 3,
+      "courseType": "THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2025_Merged_S&S_25.09.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "1BNSSK301",
+      "subjectName": "National Service Scheme (NSS)",
+      "credits": 0,
+      "courseType": "ACTIVITY",
+      "lectureHours": 0,
+      "tutorialHours": 0,
+      "practicalHours": 2,
+      "isElective": true,
+      "electiveGroup": "MNC Activity",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2025_Merged_S&S_25.09.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "1BNCCK301",
+      "subjectName": "National Cadet Corps (NCC)",
+      "credits": 0,
+      "courseType": "ACTIVITY",
+      "lectureHours": 0,
+      "tutorialHours": 0,
+      "practicalHours": 2,
+      "isElective": true,
+      "electiveGroup": "MNC Activity",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2025_Merged_S&S_25.09.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "1BPHEK301",
+      "subjectName": "Physical Education (PE) (Sports and Athletics)",
+      "credits": 0,
+      "courseType": "ACTIVITY",
+      "lectureHours": 0,
+      "tutorialHours": 0,
+      "practicalHours": 2,
+      "isElective": true,
+      "electiveGroup": "MNC Activity",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2025_Merged_S&S_25.09.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "1BYOGK301",
+      "subjectName": "Yoga",
+      "credits": 0,
+      "courseType": "ACTIVITY",
+      "lectureHours": 0,
+      "tutorialHours": 0,
+      "practicalHours": 2,
+      "isElective": true,
+      "electiveGroup": "MNC Activity",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2025_Merged_S&S_25.09.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "1BMUSK301",
+      "subjectName": "Music",
+      "credits": 0,
+      "courseType": "ACTIVITY",
+      "lectureHours": 0,
+      "tutorialHours": 0,
+      "practicalHours": 2,
+      "isElective": true,
+      "electiveGroup": "MNC Activity",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2025_Merged_S&S_25.09.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "1BSCPK301",
+      "subjectName": "Scientific Pranayama",
+      "credits": 0,
+      "courseType": "ACTIVITY",
+      "lectureHours": 0,
+      "tutorialHours": 0,
+      "practicalHours": 2,
+      "isElective": true,
+      "electiveGroup": "MNC Activity",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2025_Merged_S&S_25.09.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "1BMADE301",
+      "subjectName": "Additional Mathematics-III for EEE and ECE",
+      "credits": 0,
+      "courseType": "AUDIT",
+      "lectureHours": 2,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2025_Merged_S&S_25.09.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "1BSLPD301",
+      "subjectName": "Skill Lab - I - Printed Circuit Board Design (reflected in 8th semester Grade Card)",
+      "credits": 0,
+      "courseType": "LAB",
+      "lectureHours": 0,
+      "tutorialHours": 0,
+      "practicalHours": 2,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2025_Merged_S&S_25.09.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    }
+  ],
+  "sourceDocument": "2025_Merged_S&S_25.09.pdf",
+  "verifiedDate": "2026-11-24",
+  "verifiedBy": "Official VVCE Syllabus Documents",
+  "status": "VERIFIED"
+}

@@ -1,0 +1,371 @@
+{
+  "batch": "2025",
+  "branch": "ECE",
+  "branchFull": "Electronics & Communication Engineering",
+  "semester": 4,
+  "gradingSchemeId": "VVCE-2025",
+  "totalCredits": 20,
+  "subjects": [
+    {
+      "subjectCode": "1BECMA401",
+      "subjectName": "Probability Theory & Complex Analysis",
+      "credits": 3,
+      "courseType": "THEORY",
+      "lectureHours": 2,
+      "tutorialHours": 2,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "Final_III_to_IV_Semester_Scheme_and_Syllibi_2025_ECE.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "1BECIC402",
+      "subjectName": "Integrated Circuits and Applications",
+      "credits": 3,
+      "courseType": "THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "Final_III_to_IV_Semester_Scheme_and_Syllibi_2025_ECE.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "1BECVH403",
+      "subjectName": "Verilog HDL",
+      "credits": 3,
+      "courseType": "THEORY",
+      "lectureHours": 3,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "Final_III_to_IV_Semester_Scheme_and_Syllibi_2025_ECE.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "1BECCS404",
+      "subjectName": "Control Systems",
+      "credits": 3,
+      "courseType": "THEORY_LAB",
+      "lectureHours": 2,
+      "tutorialHours": 2,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "Final_III_to_IV_Semester_Scheme_and_Syllibi_2025_ECE.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "1BECIL405",
+      "subjectName": "Integrated Circuits and Applications Lab",
+      "credits": 1,
+      "courseType": "LAB",
+      "lectureHours": 0,
+      "tutorialHours": 0,
+      "practicalHours": 2,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "Final_III_to_IV_Semester_Scheme_and_Syllibi_2025_ECE.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "1BECVL406",
+      "subjectName": "Verilog HDL Lab",
+      "credits": 1,
+      "courseType": "LAB",
+      "lectureHours": 0,
+      "tutorialHours": 0,
+      "practicalHours": 2,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "Final_III_to_IV_Semester_Scheme_and_Syllibi_2025_ECE.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "1BECMP407",
+      "subjectName": "Ability Enhancement Course (Microcontrollers and Programming)",
+      "credits": 2,
+      "courseType": "THEORY_LAB",
+      "lectureHours": 1,
+      "tutorialHours": 0,
+      "practicalHours": 2,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "Final_III_to_IV_Semester_Scheme_and_Syllibi_2025_ECE.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "1BECBE408",
+      "subjectName": "Biology for Electronics Engineers",
+      "credits": 1,
+      "courseType": "THEORY",
+      "lectureHours": 1,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "Final_III_to_IV_Semester_Scheme_and_Syllibi_2025_ECE.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "1BECEW409",
+      "subjectName": "Electromagnetics and Wave Propagation",
+      "credits": 3,
+      "courseType": "THEORY",
+      "lectureHours": 2,
+      "tutorialHours": 2,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "Final_III_to_IV_Semester_Scheme_and_Syllibi_2025_ECE.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "1BNSSK401",
+      "subjectName": "National Service Scheme (NSS)",
+      "credits": 0,
+      "courseType": "ACTIVITY",
+      "lectureHours": 0,
+      "tutorialHours": 0,
+      "practicalHours": 2,
+      "isElective": true,
+      "electiveGroup": "MNC Activity",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "Final_III_to_IV_Semester_Scheme_and_Syllibi_2025_ECE.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "1BNCCK401",
+      "subjectName": "National Cadet Corps (NCC)",
+      "credits": 0,
+      "courseType": "ACTIVITY",
+      "lectureHours": 0,
+      "tutorialHours": 0,
+      "practicalHours": 2,
+      "isElective": true,
+      "electiveGroup": "MNC Activity",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "Final_III_to_IV_Semester_Scheme_and_Syllibi_2025_ECE.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "1BPHEK401",
+      "subjectName": "Physical Education (PE) (Sports and Athletics)",
+      "credits": 0,
+      "courseType": "ACTIVITY",
+      "lectureHours": 0,
+      "tutorialHours": 0,
+      "practicalHours": 2,
+      "isElective": true,
+      "electiveGroup": "MNC Activity",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "Final_III_to_IV_Semester_Scheme_and_Syllibi_2025_ECE.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "1BYOGK401",
+      "subjectName": "Yoga",
+      "credits": 0,
+      "courseType": "ACTIVITY",
+      "lectureHours": 0,
+      "tutorialHours": 0,
+      "practicalHours": 2,
+      "isElective": true,
+      "electiveGroup": "MNC Activity",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "Final_III_to_IV_Semester_Scheme_and_Syllibi_2025_ECE.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "1BMUSK401",
+      "subjectName": "Music",
+      "credits": 0,
+      "courseType": "ACTIVITY",
+      "lectureHours": 0,
+      "tutorialHours": 0,
+      "practicalHours": 2,
+      "isElective": true,
+      "electiveGroup": "MNC Activity",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "Final_III_to_IV_Semester_Scheme_and_Syllibi_2025_ECE.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "1BSCPK401",
+      "subjectName": "Scientific Pranayama",
+      "credits": 0,
+      "courseType": "ACTIVITY",
+      "lectureHours": 0,
+      "tutorialHours": 0,
+      "practicalHours": 2,
+      "isElective": true,
+      "electiveGroup": "MNC Activity",
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "Final_III_to_IV_Semester_Scheme_and_Syllibi_2025_ECE.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "1BMADE401",
+      "subjectName": "Additional Mathematics-IV for EEE and ECE",
+      "credits": 0,
+      "courseType": "AUDIT",
+      "lectureHours": 2,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "Final_III_to_IV_Semester_Scheme_and_Syllibi_2025_ECE.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "1BSLPD401",
+      "subjectName": "Skill Lab-II (Reflected in 8th sem grade card)- PCB Design with KiCad",
+      "credits": 0,
+      "courseType": "LAB",
+      "lectureHours": 0,
+      "tutorialHours": 0,
+      "practicalHours": 2,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "Final_III_to_IV_Semester_Scheme_and_Syllibi_2025_ECE.pdf",
+      "curriculumVersion": "2025 Scheme",
+      "status": "VERIFIED"
+    }
+  ],
+  "sourceDocument": "Final_III_to_IV_Semester_Scheme_and_Syllibi_2025_ECE.pdf",
+  "verifiedDate": "2026-11-24",
+  "verifiedBy": "Official VVCE Syllabus Documents",
+  "status": "VERIFIED"
+}

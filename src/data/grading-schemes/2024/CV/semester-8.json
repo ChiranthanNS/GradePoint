@@ -1,0 +1,77 @@
+{
+  "batch": "2024",
+  "branch": "CV",
+  "branchFull": "Civil Engineering",
+  "semester": 8,
+  "gradingSchemeId": "VVCE-2024",
+  "totalCredits": 16,
+  "subjects": [
+    {
+      "subjectCode": "BCEXX801",
+      "subjectName": "MOOCS (NPTEL/SWAYAM) 12 weeks : Humanities/arts/social science/management",
+      "credits": 3,
+      "courseType": "THEORY",
+      "lectureHours": 0,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2024_SCHEME_&_SYLLABUS_III_&_IV_SEM_CV_Dept.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BCEXX802",
+      "subjectName": "Open Elective \u2013 III (12 weeks- Online NPTEL course: Engg/Tech)",
+      "credits": 3,
+      "courseType": "THEORY",
+      "lectureHours": 0,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2024_SCHEME_&_SYLLABUS_III_&_IV_SEM_CV_Dept.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BCEIN803",
+      "subjectName": "Research Internship/ Industry Internship",
+      "credits": 10,
+      "courseType": "INTERNSHIP",
+      "lectureHours": 0,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2024_SCHEME_&_SYLLABUS_III_&_IV_SEM_CV_Dept.pdf",
+      "curriculumVersion": "2024 Scheme",
+      "status": "VERIFIED"
+    }
+  ],
+  "sourceDocument": "2024_SCHEME_&_SYLLABUS_III_&_IV_SEM_CV_Dept.pdf",
+  "verifiedDate": "2026-11-24",
+  "verifiedBy": "Official VVCE Syllabus Documents",
+  "status": "VERIFIED"
+}

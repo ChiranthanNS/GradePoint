@@ -1,0 +1,77 @@
+{
+  "batch": "2022",
+  "branch": "AIML",
+  "branchFull": "CSE (Artificial Intelligence & Machine Learning)",
+  "semester": 8,
+  "gradingSchemeId": "VVCE-2022",
+  "totalCredits": 17,
+  "subjects": [
+    {
+      "subjectCode": "BCIMO801",
+      "subjectName": "MOOCS (NPTEL/SWAYAM) 8/12 WEEKS",
+      "credits": 3,
+      "courseType": "THEORY",
+      "lectureHours": 0,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2022_scheme_syllabus.pdf",
+      "curriculumVersion": "2022 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BCIIN802",
+      "subjectName": "Research Internship/ Industry Internship",
+      "credits": 8,
+      "courseType": "INTERNSHIP",
+      "lectureHours": 0,
+      "tutorialHours": 0,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2022_scheme_syllabus.pdf",
+      "curriculumVersion": "2022 Scheme",
+      "status": "VERIFIED"
+    },
+    {
+      "subjectCode": "BCIPR883",
+      "subjectName": "Major Project (Phase-II)",
+      "credits": 6,
+      "courseType": "PROJECT",
+      "lectureHours": 0,
+      "tutorialHours": 2,
+      "practicalHours": 0,
+      "isElective": false,
+      "electiveGroup": null,
+      "assessmentScheme": {
+        "iaMaxMarks": 50,
+        "seeMaxMarks": 50,
+        "seeScaledTo": 50,
+        "finalMaxMarks": 100,
+        "components": []
+      },
+      "sourceDocument": "2022_scheme_syllabus.pdf",
+      "curriculumVersion": "2022 Scheme",
+      "status": "VERIFIED"
+    }
+  ],
+  "sourceDocument": "2022_scheme_syllabus.pdf",
+  "verifiedDate": "2026-11-23",
+  "verifiedBy": "Official VVCE Syllabus Documents",
+  "status": "VERIFIED"
+}
